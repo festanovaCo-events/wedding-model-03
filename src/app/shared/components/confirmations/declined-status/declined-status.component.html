@@ -1,11 +1,5 @@
-<div class="flex flex-col items-center justify-center gap-4 px-4 w-full">
-    <div class="flex items-center justify-center w-20 h-20 md:w-24 md:h-24 rounded-full bg-red-100 mb-2">
-        <hugeicons-icon class="text-red-600" [icon]="Cancel01Icon" [size]="40" color="currentColor" [strokeWidth]="1.75" />
-    </div>
-    <h2 class="text-heading font-bold text-xl md:text-2xl lg:text-3xl text-center font-cookie">
-        Has confirmado que no asistirás
-    </h2>
-    <p class="text-theme-text text-sm md:text-base lg:text-lg text-center max-w-md">
-        Lamentamos que no puedas acompañarnos. ¡Esperamos verte en otra ocasión especial!
-    </p>
-</div>
+<article class="m03-rsvp__response" aria-live="polite">
+  <p class="m03-rsvp__kicker">{{ content.kicker }}</p>
+  <h2 class="m03-rsvp__response-title">{{ content.title }}</h2>
+  <p class="m03-rsvp__response-text">{{ content.text }}</p>
+</article>
