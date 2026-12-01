@@ -1,30 +1,26 @@
 import { Component, Input } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { HugeiconsIconComponent } from '@hugeicons/angular';
-import { Tick02Icon } from '@hugeicons/core-free-icons';
-import { InvitationInfoResponse } from '../../../interfaces/invitation.interface';
+import { MODEL_03_INFO } from '../../../../constants/m03-info';
+import type { InvitationInfoResponse } from '../../../interfaces/invitation.interface';
+import {
+  confirmedGuestNamesFromInvitation,
+  formatGuestIndex,
+} from '../../../utils/invitation-guests';
 
 @Component({
   selector: 'app-confirmation-status',
   standalone: true,
-  imports: [CommonModule, HugeiconsIconComponent],
   templateUrl: './confirmation-status.component.html',
 })
 export class ConfirmationStatusComponent {
-  readonly Tick02Icon = Tick02Icon;
   @Input() invitationData: InvitationInfoResponse | null = null;
 
+  readonly content = MODEL_03_INFO.rsvp.responded.confirmed;
+
   get confirmedGuestNames(): string[] {
-    if (!this.invitationData) {
-      return [];
-    }
+    return confirmedGuestNamesFromInvitation(this.invitationData);
+  }
 
-    const { invitation } = this.invitationData.data;
-
-    if (invitation.guests?.length > 0) {
-      return invitation.guests.map((guest) => guest.name);
-    }
-
-    return invitation.name ? [invitation.name] : [];
+  guestIndex(value: number): string {
+    return formatGuestIndex(value);
   }
 }

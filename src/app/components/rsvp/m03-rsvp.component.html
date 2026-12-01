@@ -8,7 +8,7 @@
     } @else if (view.isDeclined) {
       <app-declined-status />
     } @else if (view.error) {
-      <app-error-status [error]="view.error" />
+      <app-error-status />
     } @else {
       <h2 class="m03-rsvp__title">{{ info.title }}</h2>
       <img class="m03-flourish" [src]="flourish" alt="" aria-hidden="true" />

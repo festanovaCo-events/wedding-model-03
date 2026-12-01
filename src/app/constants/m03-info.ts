@@ -81,6 +81,25 @@ export const MODEL_03_INFO = {
     text: 'Kindly confirm your attendance by',
     deadline: WEDDING_INFO.confirmation.deadlineBanner,
     buttonText: "Yes, I'll be there!",
+    responded: {
+      confirmed: {
+        kicker: 'GRACIAS',
+        title: 'Ya confirmaste tu asistencia',
+        text: 'Estamos emocionados de celebrar contigo este día especial.',
+        guestsLabel: 'Invitados confirmados',
+      },
+      declined: {
+        kicker: 'RESPUESTA RECIBIDA',
+        title: 'Has confirmado que no asistirás',
+        text: 'Lamentamos que no puedas acompañarnos. ¡Esperamos verte en otra ocasión especial!',
+      },
+      error: {
+        kicker: 'AVISO',
+        title: 'Algo salió mal',
+        text: 'No pudimos cargar tu información de invitación en este momento.',
+        hint: 'Intenta recargar la página o contacta al organizador del evento.',
+      },
+    },
   },
 
   confirmationGuide: {
