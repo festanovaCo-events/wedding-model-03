@@ -1,13 +1,11 @@
 import { Component } from '@angular/core';
-import { HugeiconsIconComponent } from '@hugeicons/angular';
-import { Cancel01Icon } from '@hugeicons/core-free-icons';
+import { MODEL_03_INFO } from '../../../../constants/m03-info';
 
 @Component({
   selector: 'app-declined-status',
   standalone: true,
-  imports: [HugeiconsIconComponent],
   templateUrl: './declined-status.component.html',
 })
 export class DeclinedStatusComponent {
-  readonly Cancel01Icon = Cancel01Icon;
+  readonly content = MODEL_03_INFO.rsvp.responded.declined;
 }
