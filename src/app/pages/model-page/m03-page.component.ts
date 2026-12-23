@@ -13,7 +13,7 @@ import { ModalComponent } from '../../shared/components/common/modal/modal.compo
 import { ConfirmationGuideStore } from '../../shared/services/confirmation-guide.store';
 import { ModalFlowService } from '../../shared/services/modal-flow.service';
 import { InvitationStateService } from '../../shared/services/invitation-state.service';
-import { MODEL_03_INFO } from '../../constants/m03-info';
+import { MODEL_03_INFO } from '../../constants/copy/m03.constant';
 import { APP_ROUTES, PREVIEW_QUERY_PARAM, PREVIEW_QUERY_VALUE, TOKEN_QUERY_PARAM } from '../../shared/constants/navigation/app-routes.constant';
 import { InvitationInfoResponse } from '../../shared/interfaces/invitation.interface';
 import { hasResponded } from '../../shared/utils/invitation-status';

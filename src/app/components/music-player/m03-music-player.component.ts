@@ -5,7 +5,8 @@ import { HugeiconsIconComponent } from '@hugeicons/angular';
 import { NextIcon, PauseIcon, PlayIcon, PreviousIcon } from '@hugeicons/core-free-icons';
 import { combineLatest } from 'rxjs';
 import { map } from 'rxjs/operators';
-import { MODEL_03_INFO } from '../../constants/m03-info';
+import { MODEL_03_INFO } from '../../constants/copy/m03.constant';
+import { MODEL_03_IDENTITY } from '../../constants/identity/m03.constant';
 import { BackgroundMusicService } from '../../shared/services/background-music.service';
 
 @Component({
@@ -15,7 +16,7 @@ import { BackgroundMusicService } from '../../shared/services/background-music.s
   templateUrl: './m03-music-player.component.html',
 })
 export class M03MusicPlayerComponent implements OnInit {
-  readonly music = MODEL_03_INFO.music;
+  readonly music = MODEL_03_IDENTITY.music;
   readonly hint = MODEL_03_INFO.hero.musicHint;
   readonly PreviousIcon = PreviousIcon;
   readonly PlayIcon = PlayIcon;
