@@ -8,6 +8,7 @@ import { FavouriteIcon } from '@hugeicons/core-free-icons';
 import { ExpiredBannerComponent } from '../../components/expired-banner/expired-banner.component';
 import { InvitationCardComponent } from '../../components/invitation-card/invitation-card.component';
 import { APP_ROUTES, INVITATION_PREVIEW_PATH, TOKEN_QUERY_PARAM } from '../../constants/navigation/app-routes.constant';
+import { EXPIRED_INVITATION_COPY } from '../../constants/copy/expired-invitation.constant';
 import { WEDDING_INFO } from '../../constants/identity/wedding.constant';
 import { InvitationStateService } from '../../services/invitation-state.service';
 import { InvitationInfoResponse } from '../../interfaces/invitation.interface';
@@ -21,11 +22,12 @@ import { shouldShowExpiredInvitationPage } from '../../utils/confirmation-deadli
   styleUrl: './wedding-expired-page.component.css',
 })
 export class WeddingExpiredPageComponent implements OnInit {
+  readonly copy = EXPIRED_INVITATION_COPY;
   readonly FavouriteIcon = FavouriteIcon;
   readonly coupleName = WEDDING_INFO.couple.fullName;
   readonly deadline = WEDDING_INFO.confirmation.deadlineLabel;
   readonly inviteeName$ = inject(InvitationStateService).hostName$.pipe(
-    map((name) => name?.split(' ')[0] || 'Invitado'),
+    map((name) => name?.split(' ')[0] || EXPIRED_INVITATION_COPY.fallbackName),
   );
 
   invitationUrl = '';

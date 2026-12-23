@@ -4,6 +4,7 @@ import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { HugeiconsIconComponent } from '@hugeicons/angular';
 import { ArrowDown01Icon, FavouriteIcon, SquareArrowUpRightIcon } from '@hugeicons/core-free-icons';
 import { PREVIEW_QUERY_PARAM, PREVIEW_QUERY_VALUE } from '../../constants/navigation/app-routes.constant';
+import { EXPIRED_INVITATION_COPY } from '../../constants/copy/expired-invitation.constant';
 
 @Component({
   selector: 'app-invitation-card',
@@ -13,6 +14,7 @@ import { PREVIEW_QUERY_PARAM, PREVIEW_QUERY_VALUE } from '../../constants/naviga
   styleUrl: './invitation-card.component.css',
 })
 export class InvitationCardComponent implements OnChanges {
+  readonly copy = EXPIRED_INVITATION_COPY;
   readonly FavouriteIcon = FavouriteIcon;
   readonly ArrowDown01Icon = ArrowDown01Icon;
   readonly SquareArrowUpRightIcon = SquareArrowUpRightIcon;
