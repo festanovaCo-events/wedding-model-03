@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { combineLatest, Observable } from 'rxjs';
 import { filter, map } from 'rxjs/operators';
-import { WEDDING_INFO } from '../../shared/constants/wedding-info';
+import { WEDDING_INFO } from '../../shared/constants/identity/wedding.constant';
 import { MODEL_03_INFO } from '../../constants/m03-info';
 import { RsvpView } from '../../shared/interfaces/rsvp-view.interface';
 import { ConfirmationModalHostComponent } from '../../shared/components/confirmations/confirmation-modal-host.component';

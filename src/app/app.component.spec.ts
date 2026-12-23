@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { AppComponent } from './app.component';
-import { MODEL_IDENTITY } from './shared/constants/model-identity';
+import { MODEL_IDENTITY } from './shared/constants/identity/model-identity.constant';
 import { ACTIVE_THEME } from './shared/themes/active-theme';
 
 describe('AppComponent', () => {

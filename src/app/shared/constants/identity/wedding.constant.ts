@@ -1,4 +1,4 @@
-import { ACTIVE_THEME } from '../themes/active-theme';
+import { ACTIVE_THEME } from '../../themes/active-theme';
 import {
   formatBannerDate,
   formatDottedDate,
@@ -8,7 +8,7 @@ import {
   instagramExploreUrl,
   toGoogleCalendarStamp,
   weddingEventCalendarUrl,
-} from '../utils/wedding-datetime';
+} from '../../utils/wedding-datetime';
 
 const HUSBAND_NAME = 'Daniel';
 const WIFE_NAME = 'Sophia';

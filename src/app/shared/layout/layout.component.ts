@@ -20,7 +20,7 @@ import { EntranceLetterComponent } from '../components/common/entrances/entrance
 import { LoaderHeartComponent } from '../components/common/entrances/loader-heart/loader-heart.component';
 import { FooterComponent } from '../components/common/footer/footer.component';
 import { MIN_LOADER_MS, MAX_LOADER_MS } from '../constants/loader-timing';
-import { EntranceAnimation, WEDDING_INFO } from '../constants/wedding-info';
+import { EntranceAnimation, WEDDING_INFO } from '../constants/identity/wedding.constant';
 import { BackgroundMusicService } from '../services/background-music.service';
 import { ModalFlowService } from '../services/modal-flow.service';
 import { ScrollLockService } from '../services/scroll-lock.service';
