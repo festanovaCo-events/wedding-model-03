@@ -1,5 +1,5 @@
 import { Component, Input } from '@angular/core';
-import { MODEL_03_INFO } from '../../../../constants/m03-info';
+import { CONFIRMATION_COPY } from '../../../constants/copy/confirmation.constant';
 import type { InvitationInfoResponse } from '../../../interfaces/invitation.interface';
 import {
   confirmedGuestNamesFromInvitation,
@@ -14,7 +14,7 @@ import {
 export class ConfirmationStatusComponent {
   @Input() invitationData: InvitationInfoResponse | null = null;
 
-  readonly content = MODEL_03_INFO.rsvp.responded.confirmed;
+  readonly copy = CONFIRMATION_COPY;
 
   get confirmedGuestNames(): string[] {
     return confirmedGuestNamesFromInvitation(this.invitationData);

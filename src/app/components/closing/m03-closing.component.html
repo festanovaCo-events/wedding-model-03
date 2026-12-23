@@ -1,10 +1,10 @@
 <section class="m03-section m03-section--cream m03-guest">
   <div class="m03-heading">
-    <img class="m03-heading__leaf" [src]="info.images.leaf" alt="" aria-hidden="true" />
+    <img class="m03-heading__leaf" [src]="assets.images.leaf" alt="" aria-hidden="true" />
     <h2 class="m03-section__title">{{ info.guestInfo.title }}</h2>
-    <img class="m03-heading__leaf m03-heading__leaf--flip" [src]="info.images.leaf" alt="" aria-hidden="true" />
+    <img class="m03-heading__leaf m03-heading__leaf--flip" [src]="assets.images.leaf" alt="" aria-hidden="true" />
   </div>
-  <img class="m03-flourish m03-flourish--dark" [src]="info.images.flourish" alt="" aria-hidden="true" />
+  <img class="m03-flourish m03-flourish--dark" [src]="assets.images.flourish" alt="" aria-hidden="true" />
 
   <ul class="m03-guest__list">
     <li class="m03-guest__item">
@@ -46,18 +46,18 @@
 <section class="m03-closing">
   <div class="m03-closing__top">
     <h2 class="m03-closing__thanks">{{ info.closing.thankYou }}</h2>
-    <img class="m03-flourish" [src]="info.images.flourish" alt="" aria-hidden="true" />
+    <img class="m03-flourish" [src]="assets.images.flourish" alt="" aria-hidden="true" />
   </div>
 
   <div class="m03-closing__card">
     <img
       class="m03-closing__photo"
-      [src]="info.images.footer"
-      [alt]="info.closing.photoAlt"
+      [src]="assets.images.footer"
+      [alt]="identity.closing.photoAlt"
     />
     <div class="m03-closing__sign">
       <p class="m03-closing__with">{{ info.closing.signature }}</p>
-      <p class="m03-closing__names">{{ info.closing.names }}</p>
+      <p class="m03-closing__names">{{ identity.closing.names }}</p>
       <span class="m03-closing__heart" aria-hidden="true">♡</span>
     </div>
   </div>

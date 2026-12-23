@@ -19,8 +19,9 @@ import { CommonModule } from '@angular/common';
 import { EntranceLetterComponent } from '../components/common/entrances/entrance-letter/entrance-letter.component';
 import { LoaderHeartComponent } from '../components/common/entrances/loader-heart/loader-heart.component';
 import { FooterComponent } from '../components/common/footer/footer.component';
-import { MIN_LOADER_MS, MAX_LOADER_MS } from '../constants/loader-timing';
-import { EntranceAnimation, WEDDING_INFO } from '../constants/wedding-info';
+import { ENTRANCE_COPY } from '../constants/copy/entrance.constant';
+import { MIN_LOADER_MS, MAX_LOADER_MS } from '../constants/timing/ui-timing.constant';
+import { EntranceAnimation, WEDDING_INFO } from '../constants/identity/wedding.constant';
 import { BackgroundMusicService } from '../services/background-music.service';
 import { ModalFlowService } from '../services/modal-flow.service';
 import { ScrollLockService } from '../services/scroll-lock.service';
@@ -44,6 +45,7 @@ export class LayoutComponent implements OnInit {
   modalDismissed = false;
   showContent = false;
   weddingInfo = WEDDING_INFO;
+  readonly entrance = ENTRANCE_COPY;
 
   get showsHeartLoader(): boolean {
     return this.isLoading && this.usesEntrance('heart');

@@ -8,7 +8,7 @@
     <div class="flex items-center gap-3">
       <hugeicons-icon class="text-primary" [icon]="FavouriteIcon" [size]="16" color="currentColor" [strokeWidth]="1.75" />
       <span class="font-cookie text-xl text-heading">
-        Ver la invitación de todos modos
+        {{ copy.cardTitle }}
       </span>
     </div>
 
@@ -27,7 +27,7 @@
 
     <div class="flex items-center justify-between px-5 py-3 bg-surface-alt border-b border-accent/20">
       <p class="text-xs text-muted leading-relaxed">
-        Solo lectura — ya no estás confirmado para asistir
+        {{ copy.readOnly }}
       </p>
       <a
         *ngIf="openInNewTabUrl"
@@ -36,7 +36,7 @@
         rel="noopener noreferrer"
         class="flex items-center gap-1.5 text-xs text-primary hover:text-primary-soft hover:underline shrink-0 ml-4"
       >
-        Abrir en nueva pestaña
+        {{ copy.openTab }}
         <hugeicons-icon [icon]="SquareArrowUpRightIcon" [size]="12" color="currentColor" [strokeWidth]="1.75" />
       </a>
     </div>
@@ -45,7 +45,7 @@
       <iframe
         *ngIf="safeIframeUrl"
         [src]="safeIframeUrl"
-        title="Invitación de boda"
+        [title]="copy.iframeTitle"
         class="w-full h-full border-0"
         [class.pointer-events-none]="!iframeInteractive"
         loading="lazy"

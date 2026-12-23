@@ -2,25 +2,25 @@
   <div class="m03-hero__frame">
     <div class="m03-hero__intro">
       <div class="m03-monogram" aria-hidden="true">
-        <img class="m03-monogram__wreath" [src]="info.images.wreath" alt="" />
-        <span class="m03-monogram__letters">{{ info.hero.monogram }}</span>
+        <img class="m03-monogram__wreath" [src]="assets.images.wreath" alt="" />
+        <span class="m03-monogram__letters">{{ identity.hero.monogram }}</span>
       </div>
 
       <p class="m03-hero__kicker">{{ info.hero.kicker }}</p>
       <h1 class="m03-hero__names">
-        <span>{{ info.hero.brideName }}</span>
+        <span>{{ identity.hero.brideName }}</span>
         <span class="m03-hero__amp">&</span>
-        <span>{{ info.hero.groomName }}</span>
+        <span>{{ identity.hero.groomName }}</span>
       </h1>
 
-      <img class="m03-flourish" [src]="info.images.flourish" alt="" aria-hidden="true" />
+      <img class="m03-flourish" [src]="assets.images.flourish" alt="" aria-hidden="true" />
 
-      <p class="m03-hero__date">{{ info.hero.date }}</p>
-      <p class="m03-hero__weekday">{{ info.hero.weekday }}</p>
+      <p class="m03-hero__date">{{ identity.hero.date }}</p>
+      <p class="m03-hero__weekday">{{ identity.hero.weekday }}</p>
     </div>
 
     <div class="m03-hero__stage">
-      <img class="m03-hero__photo" [src]="info.images.hero" [alt]="info.hero.photoAlt" />
+      <img class="m03-hero__photo" [src]="assets.images.hero" [alt]="identity.hero.photoAlt" />
 
       <!-- Ola superior: verde + filete dorado con glow (S-curve) -->
       <svg class="m03-s-wave m03-s-wave--top" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
@@ -84,7 +84,7 @@
     </div>
 
     <div class="m03-hero__outro">
-      <img class="m03-leaf m03-leaf--player" [src]="info.images.leaf" alt="" aria-hidden="true" />
+      <img class="m03-leaf m03-leaf--player" [src]="assets.images.leaf" alt="" aria-hidden="true" />
       <p class="m03-player__hint">{{ info.hero.musicHint }}</p>
       <span class="m03-player__heart" aria-hidden="true">♡</span>
     </div>

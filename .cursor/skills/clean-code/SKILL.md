@@ -95,13 +95,13 @@ Estas reglas se aplican así en **wedding-model-03**. El cambio se queda en el d
 - UI del modelo: `src/app/components/` (hero, events, gifts, rsvp, closing, music-player).
 - Página: `src/app/pages/model-page/`.
 - Shared: `src/app/shared/` (servicios, dominio, temas, layout, confirmaciones).
-- Copy y datos del modelo: `src/app/constants/m03-info.ts` + `src/app/shared/constants/wedding-info.ts`.
+- Copy y datos del modelo: `src/app/constants/copy/m03.constant.ts`, `src/app/constants/identity/m03.constant.ts` + `src/app/shared/constants/identity/wedding.constant.ts`.
 - Estilos del modelo: `src/styles/model-03.css` con prefijo `m03-*`.
 - Assets: `src/assets/images/` (sin carpeta `model-03/`).
 - La ruta activa usa `pages/` + `shared/` + `components/`. No añadas código nuevo bajo `src/app/features/`; ese árbol es legado/duplicado.
 
 ### Reglas concretas
-- Constantes: el tope de cupos sale de `seats_reserved` vía `GuestList`. No uses `7` ni `2` como límite inventado. Textos de UI salen de `MODEL_03_INFO` / `WEDDING_INFO`, no hardcodeados en plantillas.
+- Constantes: el tope de cupos sale de `seats_reserved` vía `GuestList`. No uses `7` ni `2` como límite inventado. Textos de UI salen de `MODEL_03_INFO` / `WEDDING_INFO` / `CONFIRMATION_COPY` / `EXPIRED_INVITATION_COPY` / `SITE_CREDIT`, no hardcodeados en plantillas. Tiempos de loader y del paso de invitados salen de `ui-timing.constant.ts`. Rutas de la app y el query de preview salen de `app-routes.constant.ts`.
 - DRY: `hasResponded` es el único criterio de invitación ya respondida. `shouldShowExpiredInvitationPage` es la única regla de expiración. La música de fondo pasa por `BackgroundMusicService`; no dupliques lógica de audio en el player.
 - Responsabilidad única: `M03PageComponent` orquesta carga, expiración y modal. Los componentes de sección solo pintan. El dominio (`GuestList`) no lleva copy de interfaz. No partas un componente de menos de unas 30 líneas.
 - Límites: el `.component.ts` exporta la clase del componente. Tipos en `shared/interfaces/`, copy en `constants/`, utilidades en `shared/utils/`. Sin `index.ts` de reexportación.

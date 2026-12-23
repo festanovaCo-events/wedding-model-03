@@ -3,8 +3,10 @@ import { CommonModule } from '@angular/common';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { combineLatest, Observable } from 'rxjs';
 import { filter, map } from 'rxjs/operators';
-import { WEDDING_INFO } from '../../shared/constants/wedding-info';
-import { MODEL_03_INFO } from '../../constants/m03-info';
+import { WEDDING_INFO } from '../../shared/constants/identity/wedding.constant';
+import { MODEL_03_ASSETS } from '../../constants/assets/m03.constant';
+import { MODEL_03_INFO } from '../../constants/copy/m03.constant';
+import { MODEL_03_IDENTITY } from '../../constants/identity/m03.constant';
 import { RsvpView } from '../../shared/interfaces/rsvp-view.interface';
 import { ConfirmationModalHostComponent } from '../../shared/components/confirmations/confirmation-modal-host.component';
 import { ConfirmationStatusComponent } from '../../shared/components/confirmations/confirmation-status/confirmation-status.component';
@@ -29,8 +31,9 @@ import { hasResponded, invitationStatusView } from '../../shared/utils/invitatio
 export class M03RsvpComponent implements OnInit {
   readonly weddingInfo = WEDDING_INFO;
   readonly info = MODEL_03_INFO.rsvp;
-  readonly leaf = MODEL_03_INFO.images.leaf;
-  readonly flourish = MODEL_03_INFO.images.flourish;
+  readonly deadline = MODEL_03_IDENTITY.deadline;
+  readonly leaf = MODEL_03_ASSETS.images.leaf;
+  readonly flourish = MODEL_03_ASSETS.images.flourish;
   readonly view$: Observable<RsvpView>;
 
   isConfirmationModalVisible = false;

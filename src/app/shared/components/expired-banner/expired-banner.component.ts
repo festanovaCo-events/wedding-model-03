@@ -1,6 +1,7 @@
 import { Component, Input } from '@angular/core';
 import { HugeiconsIconComponent } from '@hugeicons/angular';
 import { Alert02Icon, CalendarRemove01Icon } from '@hugeicons/core-free-icons';
+import { EXPIRED_INVITATION_COPY } from '../../constants/copy/expired-invitation.constant';
 
 @Component({
   selector: 'app-expired-banner',
@@ -10,6 +11,7 @@ import { Alert02Icon, CalendarRemove01Icon } from '@hugeicons/core-free-icons';
   styleUrl: './expired-banner.component.css',
 })
 export class ExpiredBannerComponent {
+  readonly copy = EXPIRED_INVITATION_COPY;
   readonly CalendarRemove01Icon = CalendarRemove01Icon;
   readonly Alert02Icon = Alert02Icon;
   @Input({ required: true }) deadline!: string;
