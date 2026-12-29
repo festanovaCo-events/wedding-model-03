@@ -183,31 +183,6 @@ html:has(.m03-page) app-footer > footer {
   transform: scaleX(-1) rotate(-10deg);
 }
 
-/* Curves (closing photo) */
-.m03-curve {
-  position: absolute;
-  left: -2%;
-  right: -2%;
-  height: 62px;
-  z-index: 2;
-  pointer-events: none;
-  background: var(--m03-green);
-}
-
-.m03-curve--top {
-  top: -1px;
-  border-bottom-left-radius: 50% 100%;
-  border-bottom-right-radius: 50% 100%;
-  box-shadow: 0 1px 0 rgba(201, 168, 76, 0.75);
-}
-
-.m03-curve--bottom {
-  bottom: -1px;
-  border-top-left-radius: 50% 100%;
-  border-top-right-radius: 50% 100%;
-  box-shadow: 0 -1px 0 rgba(201, 168, 76, 0.75);
-}
-
 /* S-curve wave dividers */
 .m03-s-wave {
   position: absolute;
@@ -371,7 +346,6 @@ html:has(.m03-page) app-footer > footer {
   margin-top: 0;
 }
 
-.m03-closing__photo-wrap,
 .m03-closing__card {
   position: relative;
   overflow: hidden;

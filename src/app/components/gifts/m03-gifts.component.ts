@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { HugeiconsIconComponent } from '@hugeicons/angular';
-import { GiftIcon } from '@hugeicons/core-free-icons';
+import GiftIcon from '@hugeicons/core-free-icons/GiftIcon';
 import { MODEL_03_ASSETS } from '../../constants/assets/m03.constant';
 import { MODEL_03_INFO } from '../../constants/copy/m03.constant';
 

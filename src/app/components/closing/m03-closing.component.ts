@@ -1,6 +1,8 @@
 import { Component } from '@angular/core';
 import { HugeiconsIconComponent } from '@hugeicons/angular';
-import { Bus01Icon, Camera01Icon, Hotel01Icon } from '@hugeicons/core-free-icons';
+import Bus01Icon from '@hugeicons/core-free-icons/Bus01Icon';
+import Camera01Icon from '@hugeicons/core-free-icons/Camera01Icon';
+import Hotel01Icon from '@hugeicons/core-free-icons/Hotel01Icon';
 import { MODEL_03_ASSETS } from '../../constants/assets/m03.constant';
 import { MODEL_03_INFO } from '../../constants/copy/m03.constant';
 import { MODEL_03_IDENTITY } from '../../constants/identity/m03.constant';

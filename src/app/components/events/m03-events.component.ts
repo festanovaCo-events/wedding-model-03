@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { HugeiconsIconComponent } from '@hugeicons/angular';
-import { ChurchIcon, UserGroupIcon } from '@hugeicons/core-free-icons';
+import ChurchIcon from '@hugeicons/core-free-icons/ChurchIcon';
+import UserGroupIcon from '@hugeicons/core-free-icons/UserGroupIcon';
 import { MODEL_03_ASSETS } from '../../constants/assets/m03.constant';
 import { MODEL_03_INFO } from '../../constants/copy/m03.constant';
 import { MODEL_03_IDENTITY } from '../../constants/identity/m03.constant';

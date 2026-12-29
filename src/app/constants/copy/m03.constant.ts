@@ -34,11 +34,6 @@ export const MODEL_03_INFO = {
   gifts: WEDDING_INFO.sections.gifts,
   guestInfo: WEDDING_INFO.sections.guestInfo,
   quote: WEDDING_INFO.quote.text,
-  instagram: {
-    title: WEDDING_INFO.sections.instagram.title,
-    description: WEDDING_INFO.sections.instagram.description,
-    buttonText: WEDDING_INFO.sections.instagram.buttonText,
-  },
 
   rsvp: {
     title: 'RSVP',
