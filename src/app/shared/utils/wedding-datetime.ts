@@ -4,13 +4,10 @@ interface ZonedParts {
   year: number;
   month: number;
   day: number;
-  hour: number;
-  minute: number;
-  weekday: string;
   monthName: string;
 }
 
-export function readZonedParts(iso: string): ZonedParts {
+function readZonedParts(iso: string): ZonedParts {
   const date = new Date(iso);
   const values = new Map(
     new Intl.DateTimeFormat('es-CO', {
@@ -18,10 +15,6 @@ export function readZonedParts(iso: string): ZonedParts {
       year: 'numeric',
       month: 'long',
       day: 'numeric',
-      hour: '2-digit',
-      minute: '2-digit',
-      hourCycle: 'h23',
-      weekday: 'long',
     })
       .formatToParts(date)
       .map((part) => [part.type, part.value]),
@@ -33,9 +26,6 @@ export function readZonedParts(iso: string): ZonedParts {
       new Intl.DateTimeFormat('en-US', { timeZone: TIME_ZONE, month: 'numeric' }).format(date),
     ),
     day: Number(values.get('day')),
-    hour: Number(values.get('hour')),
-    minute: Number(values.get('minute')),
-    weekday: values.get('weekday') ?? '',
     monthName: values.get('month') ?? '',
   };
 }
@@ -49,34 +39,12 @@ export function formatLongDate(iso: string): string {
   return `${parts.day} de ${parts.monthName} de ${parts.year}`;
 }
 
-export function formatEventDateLabel(iso: string): string {
-  const parts = readZonedParts(iso);
-  const hour = String(parts.hour).padStart(2, '0');
-  const minute = String(parts.minute).padStart(2, '0');
-  return `${capitalize(parts.weekday)} ${parts.day} de ${capitalize(parts.monthName)} - ${hour}:${minute}`;
-}
-
 export function formatBannerDate(iso: string): string {
   return paddedCalendarDate(iso, '.');
 }
 
 export function formatDottedDate(iso: string): string {
   return paddedCalendarDate(iso, ' . ');
-}
-
-export function formatModelDate(iso: string): {
-  month: string;
-  dayOfWeek: string;
-  day: string;
-  year: string;
-} {
-  const parts = readZonedParts(iso);
-  return {
-    month: parts.monthName.toLocaleUpperCase('es-CO'),
-    dayOfWeek: parts.weekday.toLocaleUpperCase('es-CO'),
-    day: String(parts.day),
-    year: String(parts.year),
-  };
 }
 
 export function formatModelTime(iso: string): string {
@@ -136,11 +104,4 @@ function paddedCalendarDate(iso: string, separator: string): string {
   const day = String(parts.day).padStart(2, '0');
   const month = String(parts.month).padStart(2, '0');
   return `${day}${separator}${month}${separator}${parts.year}`;
-}
-
-function capitalize(value: string): string {
-  if (!value) {
-    return value;
-  }
-  return value.charAt(0).toLocaleUpperCase('es-CO') + value.slice(1);
 }

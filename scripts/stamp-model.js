@@ -26,7 +26,7 @@ function writeModelIdentityModule(identity) {
 };
 `;
   writeFileSync(
-    path.join(rootDir, 'src', 'app', 'shared', 'constants', 'model-identity.ts'),
+    path.join(rootDir, 'src', 'app', 'shared', 'constants', 'identity', 'model-identity.constant.ts'),
     contents
   );
 }
@@ -87,7 +87,7 @@ function stamp(modelId) {
 
   replaceBaseHref(previous.baseHref, next.baseHref);
 
-  const files = ['package.json', 'package-lock.json', 'angular.json', 'firebase.json', 'nginx.conf'];
+  const files = ['package.json', 'package-lock.json', 'angular.json'];
   files.forEach((file) => replaceInFile(file, previous.packageName, next.packageName));
 
   writeIdentity(next);

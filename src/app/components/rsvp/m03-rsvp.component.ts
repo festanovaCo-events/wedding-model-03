@@ -3,7 +3,6 @@ import { CommonModule } from '@angular/common';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { combineLatest, Observable } from 'rxjs';
 import { filter, map } from 'rxjs/operators';
-import { WEDDING_INFO } from '../../shared/constants/identity/wedding.constant';
 import { MODEL_03_ASSETS } from '../../constants/assets/m03.constant';
 import { MODEL_03_INFO } from '../../constants/copy/m03.constant';
 import { MODEL_03_IDENTITY } from '../../constants/identity/m03.constant';
@@ -29,7 +28,6 @@ import { hasResponded, invitationStatusView } from '../../shared/utils/invitatio
   templateUrl: './m03-rsvp.component.html',
 })
 export class M03RsvpComponent implements OnInit {
-  readonly weddingInfo = WEDDING_INFO;
   readonly info = MODEL_03_INFO.rsvp;
   readonly deadline = MODEL_03_IDENTITY.deadline;
   readonly leaf = MODEL_03_ASSETS.images.leaf;

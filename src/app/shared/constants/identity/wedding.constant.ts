@@ -2,11 +2,9 @@ import { ACTIVE_THEME } from '../../themes/active-theme';
 import {
   formatBannerDate,
   formatDottedDate,
-  formatEventDateLabel,
   formatLongDate,
   formatModelTime,
   instagramExploreUrl,
-  toGoogleCalendarStamp,
   weddingEventCalendarUrl,
 } from '../../utils/wedding-datetime';
 
@@ -55,13 +53,6 @@ export const WEDDING_INFO = {
     bannerDate: formatBannerDate(CEREMONY_START),
     dottedDate: formatDottedDate(CEREMONY_START),
     weekday: REFERENCE_WEEKDAY,
-    weddingDate: CEREMONY_START,
-    ceremonyDate: formatEventDateLabel(CEREMONY_START),
-    partyDate: formatEventDateLabel(PARTY_START),
-    ceremonyDateTimeISO: toGoogleCalendarStamp(CEREMONY_START),
-    ceremonyEndDateTimeISO: toGoogleCalendarStamp(CEREMONY_END),
-    partyDateTimeISO: toGoogleCalendarStamp(PARTY_START),
-    partyEndDateTimeISO: toGoogleCalendarStamp(PARTY_END),
   },
 
   quote: {
@@ -73,11 +64,8 @@ export const WEDDING_INFO = {
       title: 'Ceremony',
       place: CEREMONY_PLACE,
       address: CEREMONY_ADDRESS,
-      location: `${CEREMONY_PLACE}, ${CEREMONY_ADDRESS}`,
-      date: formatEventDateLabel(CEREMONY_START),
       time: formatModelTime(CEREMONY_START),
       startsAt: CEREMONY_START,
-      endsAt: CEREMONY_END,
       mapsUrl: 'https://www.google.com/maps/search/?api=1&query=St+Marys+Catholic+Church',
       calendarUrl: weddingEventCalendarUrl({
         eventTitle: 'Ceremony',
@@ -93,11 +81,8 @@ export const WEDDING_INFO = {
       title: 'Reception',
       place: PARTY_PLACE,
       address: PARTY_ADDRESS,
-      location: `${PARTY_PLACE}, ${PARTY_ADDRESS}`,
-      date: formatEventDateLabel(PARTY_START),
       time: formatModelTime(PARTY_START),
       startsAt: PARTY_START,
-      endsAt: PARTY_END,
       mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Botanical+Garden',
       calendarUrl: weddingEventCalendarUrl({
         eventTitle: 'Reception',
@@ -120,8 +105,6 @@ export const WEDDING_INFO = {
   },
 
   assets: {
-    bannerImage: ACTIVE_THEME.assets.bannerImage,
-    decoration: ACTIVE_THEME.assets.decoration,
     heroImage: 'assets/images/hero.png',
     footerImage: 'assets/images/footer.png',
     leaf: 'assets/images/leaf.png',
@@ -139,9 +122,6 @@ export const WEDDING_INFO = {
       scanLabel: 'Scan to contribute',
     },
     instagram: {
-      title: 'Capture the Moment',
-      description: 'Share your photos with our hashtag',
-      buttonText: 'View on Instagram',
       hashtag: HASHTAG,
       url: instagramExploreUrl(HASHTAG),
     },

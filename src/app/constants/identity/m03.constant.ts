@@ -45,11 +45,6 @@ export const MODEL_03_IDENTITY = {
 
   deadline: WEDDING_INFO.confirmation.deadlineBanner,
 
-  instagram: {
-    hashtag: WEDDING_INFO.sections.instagram.hashtag,
-    url: WEDDING_INFO.sections.instagram.url,
-  },
-
   closing: {
     names: WEDDING_INFO.couple.fullName,
     photoAlt: `${WEDDING_INFO.couple.wifeName} y ${WEDDING_INFO.couple.husbandName}`,
